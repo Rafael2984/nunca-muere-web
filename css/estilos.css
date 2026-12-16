@@ -238,6 +238,25 @@ h2{
     padding-left:15px;
 }
 
+.galeria figure {
+    margin: 0;
+    text-align: center;
+}
+
+.galeria figure img {
+    display: block;
+    width: 100%;
+}
+
+.galeria figcaption {
+    margin-top: 8px;
+}
+
+.galeria figcaption strong,
+.galeria figcaption span {
+    display: block;
+}
+
 /* ==========================
    BIO
 ========================== */
